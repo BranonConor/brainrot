@@ -1,0 +1,8 @@
+brain rot is slang for mindless internet content, or how fried you feel after scrolling through it.
+this skill borrows that format to sneak in a real answer.
+your agent writes it, a voice reads it, and an orange runs for its life.
+say you ask why the pizza app still shows yesterday's prices.
+it might reuse a saved menu instead of fetching a fresh one.
+that's caching.
+the menu loads faster, but the prices can be stale.
+the orange is just here for cardio.

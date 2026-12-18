@@ -1,0 +1,7 @@
+you got error four twenty-nine because the server's rate limit kicked in.
+it only accepts so many requests in a set time.
+that keeps one goblin script from hogging the server.
+say you have sixty requests left this minute and your script sends a hundred at once.
+the first sixty get through, and the other forty get four twenty-nine.
+so if the server tells you when to retry, wait until then.
+otherwise, wait longer between tries instead of going full goblin.

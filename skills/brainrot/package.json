@@ -1,0 +1,16 @@
+{
+  "name": "brainrot-video-skill",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "license": "0BSD",
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@fontsource/lilita-one": "5.3.1",
+    "@napi-rs/canvas": "1.2.1",
+    "ffmpeg-static": "5.3.0",
+    "kokoro-js": "1.2.1"
+  }
+}
